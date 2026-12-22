@@ -10,5 +10,4 @@ shipping_cost = weight * rate
 ## Display the result
 print(f"Shipping Cost: {shipping_cost} USD")
  # Here is a new update by <your GitHub username>
-git config --global user.email "marquesmarjori@gmail.com"
-git config --global user.name "Marjori Marques"
+
